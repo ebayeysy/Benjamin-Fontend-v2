@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+
+@layer base {
+  body {
+    @apply bg-[#0B0B0B] text-white relative h-screen overflow-x-hidden;
+    font-family: 'Inter', 'Noto Sans Thai', sans-serif;
+  }
+
+}
